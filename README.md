@@ -2,17 +2,24 @@
 
 **Founder of [AnkSOFT](https://www.anksoft.net/en)**
 
-I founded AnkSOFT in Ankara in 2011 and have been leading it for 15 years. We provide servers, hosting and network security to businesses, agencies and resellers from Istanbul and Düsseldorf.
+I have been building and running internet infrastructure in Türkiye since 2011. I founded AnkSOFT in Ankara and have led it for 15 years. It grew from web hosting and virtual servers into an infrastructure company that operates its own network and serves customers from Istanbul and Düsseldorf.
 
-My priority is a technology company that controls its own infrastructure, builds its own tools and stands behind its word.
+### What we have built
 
-### Focus
-
-| Area | What we build |
+| Project | What it is |
 |---|---|
-| **Infrastructure** | Colocation, dedicated servers, virtualization and hosting |
-| **Security** | AnkArmor, our DDoS protection |
-| **AI operations** | Ankai, our AI support assistant, and the Digital Office that shows our operation live |
+| **AS49805** | Our own autonomous system and IP network, registered with RIPE NCC |
+| **AnkArmor** | The DDoS protection service in front of our servers |
+| **Ankai** | Our AI assistant that answers customer support requests |
+| **Digital Office** | The live control room where we follow the work of the company |
+
+### What I write about
+
+Professional standards in the hosting industry, the cost of running data centers in Türkiye and the payment fees small businesses carry. My view is simple: being a professional company is not about a logo or a website. It is about process, records, transparency and responsibility.
+
+### Expertise
+
+Data center and colocation · Dedicated and virtual servers · Network management · DDoS protection · AI and automation
 
 ### Connect
 
