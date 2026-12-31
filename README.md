@@ -2,7 +2,9 @@
 
 **Founder of [AnkSOFT](https://www.anksoft.net/en)**
 
-I have been building and running internet infrastructure in Türkiye since 2011. I founded AnkSOFT in Ankara and have led it for 15 years. It grew from web hosting and virtual servers into an infrastructure company that operates its own network and serves customers from Istanbul and Düsseldorf.
+I founded AnkSOFT in Ankara in 2011, when I was 14 years old. I have been running it ever since.
+
+What started as a teenager setting up servers is now an infrastructure company that operates its own network and serves customers from Istanbul and Düsseldorf.
 
 ### What we have built
 
