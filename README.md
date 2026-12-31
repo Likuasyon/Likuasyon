@@ -1,17 +1,17 @@
-### Merhaba, ben Berke
+# Hi, I'm Berke
 
-**[AnkSOFT](https://www.anksoft.net)**'un kurucusuyum. 2011'den beri Ankara'dan sunucu, web hosting ve oyun sunucusu hizmeti veriyoruz.
+I'm the founder of **[AnkSOFT](https://www.anksoft.net/en)**, a hosting and server company I started in Ankara, Türkiye in 2011. For more than 15 years I have been designing, building and running the infrastructure behind websites, businesses and game communities.
 
-- **Sunucu:** [VDS](https://www.anksoft.net/vds-sunucu), [fiziksel sunucu](https://www.anksoft.net/dedicated-server) ve [sunucu barındırma](https://www.anksoft.net/sunucu-barindirma)
-- **Oyun:** Minecraft, Metin2, ARK, Project Zomboid ve [diğer oyun sunucuları](https://www.anksoft.net/oyun-sunucusu)
-- **Web:** [Hosting](https://www.anksoft.net/web-hosting) ve [alan adı](https://www.anksoft.net/alan-adi)
+I like being hands-on. When we moved our entire physical infrastructure to a new data center in Istanbul in 2026, I was there for the dismantling, the transport and the rack work.
 
-Şirketin GitHub sayfası: **[@anksoftnet](https://github.com/anksoftnet)**
+### What I work on
 
-### In English
+- **Data center and servers:** colocation, dedicated servers and virtualization in Istanbul and Düsseldorf
+- **Network protection:** AnkArmor, the DDoS protection we use on our network
+- **Automation:** server delivery, billing and support workflows that run on their own
+- **AI in hosting:** Ankai, our in-house support assistant, and the Digital Office where we follow its work live
+- **Game servers:** Minecraft, Metin2, ARK, Project Zomboid and more
 
-I'm the founder of [AnkSOFT](https://www.anksoft.net/en), a hosting company based in Ankara, Türkiye. We have been running servers, web hosting and game servers since 2011.
+### Find me
 
-### Bana ulaşın
-
-[AnkSOFT iletişim](https://www.anksoft.net/iletisim) · [LinkedIn](https://www.linkedin.com/company/anksoft) · [Discord](https://discord.gg/kGwcKQKYXa) · [YouTube](https://www.youtube.com/@anksofttr)
+[LinkedIn](https://www.linkedin.com/in/berkefincanci) · [AnkSOFT](https://www.anksoft.net/en) · [AnkSOFT on GitHub](https://github.com/anksoftnet) · [Discord](https://discord.gg/kGwcKQKYXa) · [YouTube](https://www.youtube.com/@anksofttr)
