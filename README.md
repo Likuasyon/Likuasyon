@@ -1,16 +1,19 @@
-# Hi, I'm Berke
+# Berke Fincancı
 
-I'm the founder of **[AnkSOFT](https://www.anksoft.net/en)**, a hosting and server company I started in Ankara, Türkiye in 2011. For more than 15 years I have been designing, building and running the infrastructure behind websites, applications and businesses.
+**Founder of [AnkSOFT](https://www.anksoft.net/en)**
 
-I like being hands-on. When we moved our entire physical infrastructure to a new data center in Istanbul in 2026, I was there for the dismantling, the transport and the rack work.
+I founded AnkSOFT in Ankara in 2011. Today it is an infrastructure company serving businesses, agencies and resellers from Istanbul and Düsseldorf.
 
-### What I work on
+In 2026 I led the company through its biggest year so far: a full relocation to Istanbul, the launch of dedicated servers in Germany and an operation built around AI and automation.
 
-- **Data center and servers:** colocation, dedicated servers and virtualization in Istanbul and Düsseldorf
-- **Network protection:** AnkArmor, the DDoS protection we use on our network
-- **Automation:** server delivery, billing and support workflows that run on their own
-- **AI in hosting:** Ankai, our in-house support assistant, and the Digital Office where we follow its work live
+### Focus
 
-### Find me
+| Area | What we build |
+|---|---|
+| **Infrastructure** | Colocation, dedicated servers, virtualization and hosting |
+| **Security** | AnkArmor, our DDoS protection |
+| **AI operations** | Ankai, our AI support assistant, and the Digital Office that shows the whole operation live |
 
-[LinkedIn](https://www.linkedin.com/in/berkefincanci) · [AnkSOFT](https://www.anksoft.net/en) · [AnkSOFT on GitHub](https://github.com/anksoftnet) · [Discord](https://discord.gg/kGwcKQKYXa) · [YouTube](https://www.youtube.com/@anksofttr)
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/berkefincanci) · [AnkSOFT](https://www.anksoft.net/en) · [AnkSOFT on GitHub](https://github.com/anksoftnet)
