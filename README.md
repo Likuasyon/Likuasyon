@@ -15,10 +15,6 @@ What started as a teenager setting up servers is now an infrastructure company t
 | **Ankai** | Our AI assistant that answers customer support requests |
 | **Digital Office** | The live control room where we follow the work of the company |
 
-### What I write about
-
-Professional standards in the hosting industry, the cost of running data centers in Türkiye and the payment fees small businesses carry. My view is simple: being a professional company is not about a logo or a website. It is about process, records, transparency and responsibility.
-
 ### Expertise
 
 Data center and colocation · Dedicated and virtual servers · Network management · DDoS protection · AI and automation
